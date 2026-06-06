@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+    <style>
+        .students{
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+        }
+
+        .student_cad{
+            border: 1px solid green;
+            padding: 15px;
+        }
+
+    </style>    
+<body>
+        
+        <h1>Hello! World</h1>
+    <div class="students">
+        {% for student in students_list %}
+            <div class="student_cad">
+                <div class="havno">Имя: {{student.first_name}}</div>
+                <div class="havno">Фомилия: {{student.last_name}}</div>
+                <div class="havno">Возраст: {{student.age}}</div>
+                <div class="havno">Тел: {{student.phone_numbers}}</div>
+                <div class="havno">ТелРод: {{student.parent_phone_numbers}}</div>
+                <div class="havno">Группа: {{student.group}}</div>
+                <div class="havno">Имя Ментора: {{ student.group.mentor.first_name }},</div>
+            </div>
+        {% endfor %}
+    </div>
+</body>
+</html>

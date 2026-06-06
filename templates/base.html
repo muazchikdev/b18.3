@@ -1,0 +1,26 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+
+    {% include "components/header.html" %}
+
+        <main>
+            {% block main %} 
+
+            {% endblock main %}
+        </main>
+
+    {% include "components/footer.html" %}
+    
+
+<script srs="{% static  'js/main.js'%}"></script>
+
+</body>
+</html>
